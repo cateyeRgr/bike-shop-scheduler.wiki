@@ -1,1 +1,2 @@
-Welcome! Have a look at our summary!
+**Welcome!** 
+*_Bitte sieh dir unsere Zusammenfassung an._*
