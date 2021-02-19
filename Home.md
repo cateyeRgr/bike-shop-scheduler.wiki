@@ -1,2 +1,2 @@
 **Welcome!** 
-*_Bitte sieh dir unsere Zusammenfassung an._*
+*_Bitte sieh dir unsere Summary an._*
